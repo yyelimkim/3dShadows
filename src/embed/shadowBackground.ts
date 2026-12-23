@@ -2,7 +2,7 @@
 // saved scene (with its slow sway), cover-fitted and cropped into a canvas.
 //
 // Usage on a page:
-//   <canvas data-shadow-bg data-crop="x y w h" data-sway="1"></canvas>
+//   <canvas data-shadow-bg data-crop="x y w h" data-sway="1" data-grain="0"></canvas>
 //   <script type="module" src="shadow-bg.js"></script>
 // data-crop is the visible region of the studio output in 0–1 output coordinates (top-left
 // origin); the canvas cover-fits that region, keeping its centre.
@@ -35,6 +35,9 @@ export function mountShadowBackground(canvas: HTMLCanvasElement, file: SceneFile
   renderer.autoClear = false;
 
   const params: StudioParams = { ...DEFAULT_PARAMS, ...pick(file.params, DEFAULT_PARAMS) };
+  // data-grain overrides the scene's film grain (0 = none); the grain is drawn in output pixels,
+  // so it gets coarse when the crop zooms in.
+  if (canvas.dataset.grain !== undefined) params.grain = Number(canvas.dataset.grain) || 0;
   const halftone: HalftoneParams = { ...DEFAULT_HALFTONE, ...pick(file.halftone, DEFAULT_HALFTONE) };
   const look: Look = { mode: file.mode ?? 'Photogram', photo: params, halftone };
   const lightPos = new THREE.Vector3(...(file.light ?? [0.42, 1.05, 1.45]));
