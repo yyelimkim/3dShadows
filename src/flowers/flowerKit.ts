@@ -840,12 +840,13 @@ export function buildFlower(spec: FlowerSpec, options: FlowerOptions = {}): THRE
 
   const phaseA = rng.next() * Math.PI * 2;
   const phaseB = rng.next() * Math.PI * 2;
-  const amp = spec.sway.amplitude;
   const w = spec.sway.speed;
   const lean = -o.stemLean;
   outer.userData.pivots = { base, midStem, head };
   outer.userData.options = o;
   outer.userData.tick = (t: number) => {
+    // userData.swayGain (default 1) scales the sway amplitude, e.g. for a stronger background sway.
+    const amp = spec.sway.amplitude * ((outer.userData.swayGain as number | undefined) ?? 1);
     base.rotation.z = lean + amp * Math.sin(w * t + phaseA);
     base.rotation.x = amp * 0.6 * Math.sin(w * 0.77 * t + phaseB);
     midStem.rotation.z = amp * 0.5 * Math.sin(w * t + phaseA - 0.6);

@@ -2,7 +2,7 @@
 // saved scene (with its slow sway), cover-fitted and cropped into a canvas.
 //
 // Usage on a page:
-//   <canvas data-shadow-bg data-crop="x y w h"></canvas>
+//   <canvas data-shadow-bg data-crop="x y w h" data-sway="1"></canvas>
 //   <script type="module" src="shadow-bg.js"></script>
 // data-crop is the visible region of the studio output in 0–1 output coordinates (top-left
 // origin); the canvas cover-fits that region, keeping its centre.
@@ -43,6 +43,9 @@ export function mountShadowBackground(canvas: HTMLCanvasElement, file: SceneFile
   const scene = new THREE.Scene();
   const set = new FlowerSet(scene);
   set.load(file.flowers ?? []);
+  // data-sway: multiplies the flowers' sway amplitude (1 = as in the studio).
+  const swayGain = Number(canvas.dataset.sway ?? 1) || 1;
+  scene.traverse((o) => { if (o.userData.tick) o.userData.swayGain = swayGain; });
 
   const aspect = ASPECTS[file.canvas?.aspect ?? '16:10'] ?? 1.6;
   const wallH = aspect >= 1 ? Math.min(WALL_HEIGHT, 2.7 / aspect) : WALL_HEIGHT;
