@@ -23,7 +23,7 @@ type SceneFile = {
 };
 
 // Same canvas geometry as the studio (src/studio/main.ts).
-const ASPECTS: Record<string, number> = { '16:10': 16 / 10, '3:2': 3 / 2, '4:3': 4 / 3, '1:1': 1, '4:5': 4 / 5, '2:3': 2 / 3 };
+const ASPECTS: Record<string, number> = { '16:10': 16 / 10, '3:2': 3 / 2, '4:3': 4 / 3, '1:1': 1, '4:5': 4 / 5, '2:3': 2 / 3, '1512:713': 1512 / 713 }; // 1512:713 = the Those Who Paint Breath hero
 const WALL_CENTER = new THREE.Vector3(0, 1.15, -0.9);
 const WALL_HEIGHT = 1.62;
 const MAX_TARGET = 4096; // longest side of the full-output render target

@@ -11,7 +11,7 @@ import { ShadowPipeline, createOutputMaterial, type Look, type StudioMode } from
 const STAGE_BG = '#a19a90';
 const DISC_COLOR = '#c2af6a';
 
-const ASPECTS: Record<string, number> = { '16:10': 16 / 10, '3:2': 3 / 2, '4:3': 4 / 3, '1:1': 1, '4:5': 4 / 5, '2:3': 2 / 3 };
+const ASPECTS: Record<string, number> = { '16:10': 16 / 10, '3:2': 3 / 2, '4:3': 4 / 3, '1:1': 1, '4:5': 4 / 5, '2:3': 2 / 3, '1512:713': 1512 / 713 }; // 1512:713 = the Those Who Paint Breath hero
 const WALL_CENTER = new THREE.Vector3(0, 1.15, -0.9);
 const WALL_HEIGHT = 1.62;
 
@@ -678,6 +678,15 @@ function openInfo() {
   info.domElement.scrollIntoView({ block: 'nearest' });
 }
 if (location.hash === '#info') openInfo();
+
+// ?scene=/scenes/<name>.json opens a scene file from the project (e.g. a site background).
+const sceneUrl = new URLSearchParams(location.search).get('scene');
+if (sceneUrl) {
+  fetch(sceneUrl)
+    .then((r) => r.json())
+    .then((file: SceneFile) => { load(file); commit(); })
+    .catch((err) => console.warn('Could not load scene', sceneUrl, err));
+}
 
 let exporting = false;
 async function exportPng(scale: number) {

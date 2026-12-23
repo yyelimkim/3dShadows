@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "canvas": {
+    "aspect": "1512:713",
+    "outputWidth": 1600
+  },
+  "light": [
+    0.41991535099686567,
+    1.0504682114725934,
+    1.4498003649855034
+  ],
+  "sway": true,
+  "preset": "Blue negative",
+  "mode": "Photogram",
+  "params": {
+    "lightSize": 0.045,
+    "softness": 1,
+    "translucency": 0.5,
+    "veinDetail": 0.4,
+    "paper": "#4086bc",
+    "rampLight": "#6e9fd0",
+    "rampMid": "#a9b3dc",
+    "rampDeep": "#e3d4e6",
+    "midPosition": 0.5,
+    "density": 1,
+    "hue": 0,
+    "saturation": 1,
+    "brightness": 0,
+    "contrast": 1.31,
+    "gamma": 1,
+    "blackPoint": 0,
+    "whitePoint": 1,
+    "temperature": 0,
+    "tint": 0,
+    "extraBlur": 0.45,
+    "blurFalloff": 1,
+    "bloom": 0.25,
+    "ghost": 0,
+    "ghostOffset": 12,
+    "ghostAngle": 35,
+    "misregister": 0,
+    "grain": 0.32,
+    "grainSize": 1.4,
+    "fiber": 0.05,
+    "dust": 0,
+    "scratches": 0,
+    "banding": 0,
+    "unevenLight": 0.08,
+    "vignette": 0.05,
+    "scanRotation": 0,
+    "border": 0,
+    "castColor": "#f2d9c4",
+    "cast": 0,
+    "inverse": 0
+  },
+  "halftone": {
+    "edges": "Soft (shrinking dots)",
+    "edgeBlur": 0.5,
+    "ringBelow": 0,
+    "dotSize": 0.9,
+    "minDot": 1.5,
+    "style": "Dots",
+    "cellSize": 11,
+    "angle": 0,
+    "threshold": 0.5,
+    "contrast": 1.2,
+    "gamma": 1,
+    "ink": "#111111",
+    "paper": "#ffffff",
+    "invert": false
+  },
+  "flowers": [
+    {
+      "type": "carnation",
+      "settings": {
+        "seed": 5,
+        "openness": 0.75,
+        "stemLean": 0.06,
+        "bend": 1.3,
+        "stemHeight": 1.1,
+        "scale": 1
+      },
+      "position": [
+        0.5153588317705041,
+        -0.12311273923465649,
+        -0.31963166488886763
+      ],
+      "rotation": [
+        3.117751155431156,
+        0.26445848978485026,
+        3.0722439379757063
+      ],
+      "scale": [
+        1.2000000000000004,
+        1.2,
+        1.2000000000000004
+      ]
+    },
+    {
+      "type": "iris",
+      "settings": {
+        "seed": 11,
+        "openness": 0.95,
+        "stemLean": 0.02,
+        "bend": 0.8,
+        "stemHeight": 1,
+        "scale": 1.06
+      },
+      "position": [
+        0.6618463778660852,
+        0.29655188417187367,
+        -0.39529819624295315
+      ],
+      "rotation": [
+        -3.141592653589793,
+        -0.6661607918124339,
+        -3.141592653589793
+      ],
+      "scale": [
+        1.2000000000000006,
+        1.2,
+        1.2000000000000006
+      ]
+    },
+    {
+      "type": "leaves",
+      "settings": {
+        "seed": 9,
+        "openness": 0.6,
+        "stemLean": -0.05,
+        "bend": 1.2,
+        "stemHeight": 1,
+        "scale": 1
+      },
+      "position": [
+        0.22008634631320045,
+        0.4486281151728291,
+        0.16112472954138868
+      ],
+      "rotation": [
+        0.03877050667797086,
+        -0.7697801312580815,
+        0.054161645901637634
+      ],
+      "scale": [
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    {
+      "type": "carnation",
+      "settings": {
+        "seed": 4,
+        "openness": 0.14,
+        "stemLean": 0.05,
+        "bend": 1.5,
+        "stemHeight": 0.94,
+        "scale": 1.02
+      },
+      "position": [
+        0.663881396145591,
+        -0.07448967268953299,
+        -0.5181635348150729
+      ],
+      "rotation": [
+        -0.11430085433651227,
+        -0.8371670152034758,
+        -0.17915610490474868
+      ],
+      "scale": [
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    {
+      "type": "carnation",
+      "settings": {
+        "seed": 6316,
+        "openness": 0.8,
+        "stemLean": 0,
+        "bend": 1,
+        "stemHeight": 1,
+        "scale": 1
+      },
+      "position": [
+        -0.2568236527907985,
+        -0.34092800156407554,
+        0.0964774294572826
+      ],
+      "rotation": [
+        2.9960957879075596,
+        1.097353275778627,
+        -2.9825937872433124
+      ],
+      "scale": [
+        1.480791363123127,
+        1.4807913631231264,
+        1.4807913631231269
+      ]
+    }
+  ]
+}
